@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ghid Craiova</title>
+        <style>
+            body{
+                background-color: lightcyan;
+                color:black;
+                font-family: sans-serif;
+                text-align: center;
+                margin: 0;
+                overflow-x: hidden;
+            }
+            div{
+                background-color: beige;
+                padding: 20px;
+                margin: 20px auto;
+                max-width: 800px;
+                border-radius: 15px;
+            }
+            a:hover{
+                background-color: #2980b9 ;
+            }
+            a{
+                display: inline-block;
+                background-color: #3498db;
+                color: white;
+                padding: 10px 22px;
+                text-decoration: none;
+                border-radius: 10px;
+                font-weight: bold;
+            }
+            nav{
+                
+                justify-content: flex-end;
+                
+                background-color: #3498db;
+                
+            }
+            .meniu-miscator{
+                display: flex; 
+                gap: 12px;
+                animation: defilare 12s linear infinite;
+            }
+            .meniu-miscator:hover{
+                animation-play-state: paused;
+            }
+            @keyframes defilare {
+                from{
+                    transform: translateX(100vw);
+                }
+                to{
+                    transform: translateX(-100%);
+                }
+            }
+            p{
+                line-height: 1.6;
+                font-size: 17px;
+            }
+            img{
+                width: 45%;
+                border-radius: 10px;
+                margin-top: 15px;
+                object-fit: cover;
+                height:200px;
+            }
+            .rand-prezentare{
+                display: flex;
+                align-items: center;
+                gap:20px;
+                margin-top:30px;
+                text-align: left;
+            }
+            .invers{
+                flex-direction: row-reverse;
+            }
+            footer{
+                background-color: beige;
+                padding: 20px;
+                margin-top: 40px;
+            }
+            footer p{
+                font-size: 13px;
+                margin: 5px 0px;
+                
+            }
+            footer a{
+                padding: 6px 14px;
+                font-size: 13px;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <span class="meniu-miscator"><a href="cafenele.html">Cafenele & Studiu</a>
+            <a href="restaurante.html">Restaurante</a>
+            <a href="cluburi.html">Cluburi</a>
+            <a href="prieteni.html">Iesit cu prietenii</a></span>
+        </nav>
+        <div>
+            <h1>Bine ai venit in Craiova!</h1>
+            <p>Craiova, oraș bogat în turism odată cu sosirea celebrului Târg de Crăciun, prezintă o largă gamă de activități și lucruri interesante de practicat. Poți ajunge de la vizitat mall-uri, restaurante și cafenele la vizionarea meciurilor europene pe impresionantul stadion Ion Oblemenco, alături de 30 de mii de olteni.</p>
+            <section class="rand-prezentare">
+                <img src="parc.jpg" alt="Parcul Nicolae Romanescu">
+                <article>
+                    <h3>Parcul Nicolae Romanescu</h3>
+                    <p>Acest parc este unul dintre cele mai frumoase spatii din Europa, cu o natura foarte bogata si o mica gradina zoologica</p>
+                </article>
+            </section>
+            <section class="rand-prezentare invers">
+                <img src="stadion.jpg" alt="Stadionul Ion Oblemenco">
+                <article>
+                    <h3>Stadionul Universitatii Craiova</h3>
+                    <p>Stadionul Craiovei este unul dintre cele mai moderne si spatioase stadioane ale Romaniei. Alaturi de echipa, suporterii traiesc seri minunate sarbatorind victoriile frumoase de la suprafata jocului.</p>
+                </article>
+            </section>
+            <section class="rand-prezentare">
+                <img src="centrul_istoric__al_craiovei.jpg" alt="Centrul Vechi al Craiovei">
+                <article>
+                    <h3>Centrul Craiovei</h3>
+                    <p>Centrul orasului Craiova reprezinta un punct istoric important. Te poti plimba alaturi de prieteni sau familie pe bulevarduri mari, printre o multime de terase si turisti. Cu ocazia targului de Craciun, puteti urmari luminitele spectaculoase sau puteti incerca delicatesele romanesti.</p>
+                </article>
+            </section>
+        </div>
+        <footer>
+            <p>Proiect realizat de Mihai Robert Andrei - Clasa a X-a - Craiova,2026</p>
+            <p>Ai o sugestie de locatie noua? Scrie-mi pe Instagram/Email!</p>
+            <a href="https://www.instagram.com/anndreii.11/">Instagram</a>
+            <p>Mail: mihai.robert.andrei23@gmail.com</p>
+            <a href="#">Inapoi Sus</a>
+        </footer>
+    </body>
+</html>
